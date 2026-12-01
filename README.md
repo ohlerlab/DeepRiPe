@@ -8,3 +8,12 @@ We have designed a multitask and multimodal deep neural network for characterizi
 ###
 
 Input data for the PAR_CLIP models can be found at: https://ohlerlab.mdc-berlin.de/software/DeepRiPe_140/
+
+## de.NBI Service
+
+<img src="img/denbi-logo-color.svg" alt="de.NBI logo" width="300">
+
+This is an approved de.NBI service.
+
+### License
+GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007
